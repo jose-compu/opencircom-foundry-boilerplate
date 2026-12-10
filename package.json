@@ -10,7 +10,7 @@
     "clean": "rm -rf build out cache"
   },
   "dependencies": {
-    "opencircom": "^0.12.0"
+    "opencircom": "^0.12.1"
   },
   "devDependencies": {
     "circomlibjs": "^0.1.7",
